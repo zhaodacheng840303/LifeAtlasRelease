@@ -1,9 +1,9 @@
 {
-  "versionCode": 7,
+  "versionCode": 8,
   "versionName": "0.5-mvp",
   "apk": "LifeAtlas-v0.5-mvp.apk",
   "size": 25132479,
-  "sha256": "02d2859319ee135c0f398cde1390723ded3391a688876449bc30e5fb57251b58",
+  "sha256": "1efe6722e82818c79c48f671d42b9a173795e170240e20b47b1b8def6c127646",
   "notes": "v0.5: 自动恢复被中断的记录/地图定位蓝点+定位按钮+去缩放按钮/STEP_COUNTER并行采集/应用内版本更新",
   "updated": "2026-12-03"
 }
