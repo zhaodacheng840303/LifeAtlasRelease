@@ -1,9 +1,9 @@
 {
-  "versionCode": 11,
-  "versionName": "0.6-mvp",
-  "apk": "LifeAtlas-v0.6-mvp.apk",
-  "size": 25148921,
-  "sha256": "d08d9ae8f70c90ea68bec1d953572039f7f32b08b61146963db150dab97fd9af",
-  "notes": "v0.6: 分层架构重构+轨迹双份数据(raw/computed)+写时计算攒批落盘+旧数据迁移+距离基准点bug修复",
-  "updated": "2026-12-03"
+  "versionCode": 13,
+  "versionName": "0.7-mvp",
+  "apkFile": "LifeAtlas-v0.7-mvp.apk",
+  "bytes": 25148913,
+  "sha256": "7d4d590f79c2edd8dd586265d7c54a4fc84fce86a16fcf1584d508ec861e8887",
+  "releaseTag": "v0.7-mvp",
+  "notes": "修复 v0.6 采集失效（Manifest 服务指向旧包）；tracks.csv 改为段闭合记录"
 }
